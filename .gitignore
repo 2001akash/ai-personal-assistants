@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+logs/
+evaluation/results/
+*.pdf
+!docs/EVALUATION_REPORT.pdf
+.DS_Store
+.idea/
+.vscode/
+*.log
+models/
+.cache/
+wandb/
